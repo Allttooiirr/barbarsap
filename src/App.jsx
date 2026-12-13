@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import { Routes, Route, NavLink, Link, useLocation } from 'react-router-dom'
 import { Canvas } from '@react-three/fiber'
 import { Float, ContactShadows, Environment } from '@react-three/drei'
-import { ArrowUpRight, ArrowRight, Menu, X, Instagram, MapPin, Clock3, Phone, Scissors, Star, Check, ChevronDown } from 'lucide-react'
+import { ArrowUpRight, ArrowRight, Menu, X, MapPin, Clock3, Phone, Scissors, Star, Check, ChevronDown } from 'lucide-react'
 import { shop, services, barbers, whatsappLink } from './config'
 
 function Sculpture(){
